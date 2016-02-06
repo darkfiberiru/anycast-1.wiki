@@ -13,4 +13,5 @@ Use BGPStream (e.g., pybgpstream or bgpreader) to observe changes. Option to coo
 
 Three anycast nodes using Peering.usc.edu
 
+
 What happens when you add or remove instances can you predict where the traffic goes.
