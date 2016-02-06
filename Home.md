@@ -11,7 +11,12 @@ Use BGPStream (e.g., pybgpstream or bgpreader) to observe changes. Option to coo
 
 ***
 
-Three anycast nodes using Peering.usc.edu
+Three??? anycast nodes using Peering.usc.edu
+
+Traceroutes using atlas 
+Visualization through d3 framework
+Map/Circular ASN view
+
 
 
 What happens when you add or remove instances can you predict where the traffic goes.
