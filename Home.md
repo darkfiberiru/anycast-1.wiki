@@ -14,7 +14,7 @@ Use BGPStream (e.g., pybgpstream or bgpreader) to observe changes. Option to coo
 Three??? anycast nodes using Peering.usc.edu
 
 Traceroutes using atlas 
-Visualization through d3 framework
+Visualization through d3 framework (Circular view: http://bl.ocks.org/mbostock/4063550)
 Map/Circular ASN view
 
 
