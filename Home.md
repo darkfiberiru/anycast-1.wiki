@@ -20,3 +20,23 @@ Map/Circular ASN view
 
 
 What happens when you add or remove instances can you predict where the traffic goes.
+
+
+
+***
+
+Prefix
+184.164.240.0/24(everywhere)
+184.164.241.0/24
+
+
+61574 amsterdam01 tap5 up 100.126.4.3
+61575 cornell01 tap3 down
+61576 gatech01 tap6 up 100.126.5.4
+263842 isi01 tap2 up 100.126.1.2
+263844 seattle01 tap1 up 100.126.0.4
+263843 ufmg01 tap7 up 100.126.6.2
+phoenix01 tap4 up 100.126.3.2
+
+
+61574, 61575, 61576, 263842, 263843, 263844
